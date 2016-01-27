@@ -2,6 +2,8 @@ Start by loading an image into PNG Mask, this may be a clean PNG or a PNG contai
 
 ![File > Open Image](https://i.imgur.com/IPTrjDO.png)
 
+If a window pops up asking for you to select a steganography method select `None/Cancel`.
+
 Next, navigate to `Action > Inject` and select the data type you would like to inject the file with.
 
 ![Action > Inject > Text](https://i.imgur.com/dO4wZHB.png)
